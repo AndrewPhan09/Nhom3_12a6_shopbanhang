@@ -1,0 +1,338 @@
+[
+  {
+    "id": "micay-01",
+    "name": "Mì cay xúc xích bò",
+    "price": "35.000",
+    "imageURL": "https://food.ibin.vn/images/data/product/mi-kim-chi-bo/mi-kim-chi-bo-001.jpg",
+    "category": "micay",
+    "hotsale": false
+  },
+  {
+    "id": "micay-02",
+    "name": "Mì cay hải sản",
+    "price": "45.000",
+    "imageURL": "https://bizweb.dktcdn.net/100/489/006/files/my-cay-9.jpg?v=1697701753567",
+    "category": "micay",
+    "hotsale": false
+  },
+  {
+    "id": "micay-03",
+    "name": "Mì cay kim chi",
+    "price": "35.000",
+    "imageURL": "https://food.ibin.vn/images/data/product/mi-kim-chi-ca/mi-kim-chi-ca-001.jpg",
+    "category": "micay",
+    "hotsale": true
+  },
+  {
+    "id": "micay-04",
+    "name": "Mì cay chả cá xúc xích",
+    "price": "30.000",
+    "imageURL": "https://micaynagathuduc.com/wp-content/uploads/2022/07/menueditor_item_f33cd2d7834c4840.jpg",
+    "category": "micay",
+    "hotsale": false
+  },
+  {
+    "id": "micay-05",
+    "name": "Mì cay thập cẩm",
+    "price": "55.000",
+    "imageURL": "https://food.ibin.vn/images/data/product/mi-kim-chi-thap-cam/mi-kim-chi-thap-cam-001.jpg",
+    "category": "micay",
+    "hotsale": true
+  },
+  {
+    "id": "micay-06",
+    "name": "Mì cay đặc biệt đặc biệt",
+    "price": "65.000",
+    "imageURL": "https://food.ibin.vn/images/data/product/mi-kim-chi-thap-cam/mi-kim-chi-thap-cam-001.jpg",
+    "category": "micay",
+    "hotsale": false
+  },
+  {
+    "id": "HQ-01",
+    "name": "Tokbokki truyền thống",
+    "price": "30.000",
+    "imageURL": "https://i.pinimg.com/736x/ed/51/6a/ed516a21d1672bb4eccb1775c6e61ebf.jpg",
+    "category": "HQ",
+    "hotsale": false
+  },
+  {
+    "id": "HQ-02",
+    "name": "Tokbokki phô mai",
+    "price": "39.000",
+    "imageURL": "https://i.pinimg.com/1200x/ae/cf/81/aecf81656776eecccaeefac580388f92.jpg",
+    "category": "HQ",
+    "hotsale": true
+  },
+  {
+    "id": "HQ-03",
+    "name": "Gà sốt cay Hàn Quốc",
+    "price": "45.000",
+    "imageURL": "https://cdn11.dienmaycholon.vn/filewebdmclnew/public/userupload/files/kien-thuc/cach-lam-ga-ran-sot-cay-han-quoc/cach-lam-ga-ran-sot-cay-han-quoc-5.jpg",
+    "category": "HQ",
+    "hotsale": true
+  },
+  {
+    "id": "HQ-04",
+    "name": "Kimbap thường",
+    "price": "25.000",
+    "imageURL": "https://i.pinimg.com/236x/07/84/70/0784701da0758305657ba3226cc237f6.jpg",
+    "category": "HQ",
+    "hotsale": false
+  },
+  {
+    "id": "HQ-05",
+    "name": "Kimbap chiên",
+    "price": "25.000",
+    "imageURL": "https://i.pinimg.com/1200x/8a/09/14/8a091481f327cb1813ef2067e95a11d3.jpg",
+    "category": "HQ",
+    "hotsale": false
+  },
+  {
+    "id": "HQ-06",
+    "name": "Cơm trộn Hàn Quốc",
+    "price": "39.000",
+    "imageURL": "https://i.pinimg.com/736x/00/44/0e/00440e34f39e384d640b09c16c67ca96.jpg",
+    "category": "HQ",
+    "hotsale": true
+  },
+  {
+    "id": "Ts-tc-01",
+    "name": "Trà sữa truyền thống",
+    "price": "20.000",
+    "imageURL": "https://i.pinimg.com/1200x/0b/ce/1e/0bce1e592b464e89ca8ee64336f921b7.jpg",
+    "category": "Ts-tc",
+    "hotsale": true
+  },
+  {
+    "id": "Ts-tc-02",
+    "name": "Trà sữa matcha",
+    "price": "25.000",
+    "imageURL": "https://i.pinimg.com/736x/54/3d/78/543d7840908f73aeb53fbfed76c71cee.jpg",
+    "category": "Ts-tc",
+    "hotsale": false
+  },
+  {
+    "id": "Ts-tc-03",
+    "name": "Trà vải",
+    "price": "25.000",
+    "imageURL": "https://i.pinimg.com/1200x/dd/3c/a1/dd3ca1487b9cc01cc806e000efa89d8c.jpg",
+    "category": "Ts-tc",
+    "hotsale": false
+  },
+  {
+    "id": "Ts-tc-04",
+    "name": "Trà tắc",
+    "price": "15.000",
+    "imageURL": "https://i.pinimg.com/736x/83/dc/13/83dc13132b07cf8b36624f0f90924816.jpg",
+    "category": "Ts-tc",
+    "hotsale": false
+  },
+  {
+    "id": "Ts-tc-05",
+    "name": "Trà chanh",
+    "price": "15.000",
+    "imageURL": "https://i.pinimg.com/1200x/19/10/14/19101467353f72ff4ab38e0b4c637f74.jpg",
+    "category": "Ts-tc",
+    "hotsale": false
+  },
+  {
+    "id": "Ts-tc-06",
+    "name": "Matcha latte",
+    "price": "30.000",
+    "imageURL": "https://i.pinimg.com/736x/ae/e5/77/aee577704f19d6519803cb7eb023f87f.jpg",
+    "category": "Ts-tc",
+    "hotsale": true
+  },
+  {
+    "id": "nc-st-01",
+    "name": "Nước ép cam",
+    "price": "25.000",
+    "imageURL": "https://product.hstatic.net/200000723779/product/e1b07ac46dcb4bdd835ec1e98cd4cf83_d1bc01a388704ddd8539a59a8dd6a7b2_grande.jpg",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "nc-st-02",
+    "name": "Nước ép dưa hấu",
+    "price": "20.000",
+    "imageURL": "https://www.cet.edu.vn/wp-content/uploads/2020/06/cach-lam-nuoc-ep-dua-hau.jpg",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "nc-st-03",
+    "name": "Nước ép ổi",
+    "price": "20.000",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafk8uVauOHPqoB5IDDXSAlcnz1AHWoQSdcVQS17p1ScKKmFnnAXf4c6c&s=10",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "nc-st-04",
+    "name": "Sinh tố bơ",
+    "price": "30.000",
+    "imageURL": "https://tiki.vn/blog/wp-content/uploads/2023/04/sinh-to-bo-sua-chua.jpg",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "nc-st-05",
+    "name": "Sinh tố xoài",
+    "price": "25.000",
+    "imageURL": "https://dayphache.edu.vn/wp-content/uploads/2016/02/cach-lam-sinh-to-xoai-sua-dac.jpg",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "nc-st-06",
+    "name": "Sinh tố dâu",
+    "price": "30.000",
+    "imageURL": "https://unie.com.vn/wp-content/uploads/2019/12/8a144ce605b25f12446800f3486e2169.jpg",
+    "category": "nc-st",
+    "hotsale": false
+  },
+  {
+    "id": "Trangmieng-01",
+    "name": "Bánh flan",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/736x/26/9d/3e/269d3edce57167137e37725b37009099.jpg",
+    "category": "Trangmieng",
+    "hotsale": true
+  },
+  {
+    "id": "Trangmieng-02",
+    "name": "Sữa chua",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/236x/07/53/50/07535088dca479a6567b2d35987776d5.jpg",
+    "category": "Trangmieng",
+    "hotsale": false
+  },
+  {
+    "id": "Trangmieng-03",
+    "name": "Kem tươi",
+    "price": "5.000",
+    "imageURL": "https://i.pinimg.com/1200x/39/e3/e3/39e3e37f1b12684cee8e930e7a76936b.jpg",
+    "category": "Trangmieng",
+    "hotsale": true
+  },
+  {
+    "id": "nc-gk-01",
+    "name": "Coca-Cola",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/1200x/29/97/7c/29977c14a88d977df8d2457f47c00d7d.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+  {
+    "id": "nc-gk-02",
+    "name": "Pepsi",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/1200x/29/97/7c/29977c14a88d977df8d2457f47c00d7d.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+  {
+    "id": "nc-gk-03",
+    "name": "7Up",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/736x/0b/ff/58/0bff5852b89522b40180ab3820b0476a.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+  {
+    "id": "nc-gk-04",
+    "name": "Sting",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/736x/0b/90/fc/0b90fccb810d22a293f28111e51d5ffa.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+  {
+    "id": "nc-gk-05",
+    "name": "Nước suối",
+    "price": "5.000",
+    "imageURL": "https://i.pinimg.com/736x/cd/f8/bd/cdf8bda1bac3232bf6ee912814a94bd6.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+    {
+    "id": "nc-gk-06",
+    "name": "Sữa tươi",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/736x/6e/c8/da/6ec8da7ee3937519d440201da863893e.jpg",
+    "category": "nc-gk",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-01",
+    "name": "Chân gà sốt Thái",
+    "price": "35.000",
+    "imageURL": "https://i.pinimg.com/1200x/20/6b/1e/206b1e03b5680d1c85f5b084f4e5551f.jpg",
+    "category": "anvat",
+    "hotsale": true
+  },
+  {
+    "id": "anvat-02",
+    "name": "Bắp xào bơ",
+    "price": "20.000",
+    "imageURL": "https://beptruong.edu.vn/wp-content/uploads/2020/05/bap-xao-bo.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-03",
+    "name": "Chuối chiên",
+    "price": "10.000",
+    "imageURL": "https://i.pinimg.com/736x/2b/37/7f/2b377fee82965ec6ab6ccdc8fa7d2cc8.jpg",
+    "category": "anvat",
+    "hotsale": true
+  },
+  {
+    "id": "anvat-04",
+    "name": "Xoài lắc muối ớt",
+    "price": "20.000",
+    "imageURL": "https://www.huongnghiepaau.com/wp-content/uploads/2017/09/cach-lam-xoai-lac.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-05",
+    "name": "Cóc lắc",
+    "price": "20.000",
+    "imageURL": "https://i.pinimg.com/736x/fc/32/56/fc32566fda6ba6832a8417359ead54b8.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-06",
+    "name": "Ổi lắc",
+    "price": "20.000",
+    "imageURL": "https://i.pinimg.com/736x/0a/4e/5c/0a4e5cb33aff24758bcd7625bcc44288.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-07",
+    "name": "Bánh tráng nướng",
+    "price": "15.000 - 20.000",
+    "imageURL": "https://fullofplants.com/wp-content/uploads/2021/06/vegan-banh-trang-nuong-rice-paper-vietnamese-pizza-with-mayo-and-chili-sauce-thumb.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-08",
+    "name": "Bánh tráng trộn truyền thống",
+    "price": "20.000",
+    "imageURL": "https://i.pinimg.com/1200x/09/fe/d6/09fed6c636fa7598e4dd7b3b686331ad.jpg",
+    "category": "anvat",
+    "hotsale": false
+  },
+  {
+    "id": "anvat-09",
+    "name": "Bánh tráng cuốn bơ",
+    "price": "20.000",
+    "imageURL": "https://i.pinimg.com/1200x/e7/c5/c8/e7c5c8a70aaf4f981eea1658686d5cc2.jpg",
+    "category": "anvat",
+    "hotsale": true
+  }
+]

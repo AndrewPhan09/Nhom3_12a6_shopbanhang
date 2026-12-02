@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../Assets/logo.png" alt="" height="80">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link custom-link" href="../index.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle custom-dropdown-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Danh mục
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="../index.html#micay">Mì cay</a></li>
+                                <li><a class="dropdown-item" href="../index.html#HQ">Món Hàn Quốc</a></li>
+                                <li><a class="dropdown-item" href="../index.html#Ts-tc">Trà sữa - trà trái cây</a></li>
+                                <li><a class="dropdown-item" href="../index.html#nc-st">Nước ép - sinh tố</a></li>
+                                <li><a class="dropdown-item" href="../index.html#Trangmieng">Tráng miệng</a></li>
+                                <li><a class="dropdown-item" href="../index.html#nc-gk">Nước giải khát</a></li>
+                                <li><a class="dropdown-item" href="../index.html#anvat">Ăn vặt</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link ms-3 custom-link" href="./recruitment.html">Tuyển dụng</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link custom-link" href="./faq.html">Trợ giúp</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link custom-link" href="./contact.html">Liên hệ</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" onsubmit="return false;">
+                        <input class="form-control me-2" type="search" placeholder="Tìm kiếm..." aria-label="Search">
+                        <button class="btn btn-outline-primary" type="submit"><i class="fa fa-search"></i></button>
+                    </form>
+                    <div class="icon ms-3">
+                        <a href="./cart.html" class="me-3">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <div id="navbar-links">
+                            <a href="./LoginRegister.html">
+                                <i class="fa-solid fa-user" id="users"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="body mt-4">
+            <div class="container">
+                
+
+                <h2 class="text-center fw-semibold">Câu hỏi thường gặp</h2>
+                <div class="accordion accordion-flush" id="faqAccordion">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                          Câu hỏi 1: Cách để đăng kí
+                        </button>
+                      </h2>
+                      <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: var(--surface-soft); color: var(--text-color);">Nhấn vào icon người dùng, nhấn đăng kí bên phải, điền thông tin người dùng và nhấn đăng kí (Sau khi đăng kí thì phải đăng nhập).</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                          Câu hỏi 2: Làm sao tôi có thể đặt món ăn?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: var(--surface-soft); color: var(--text-color);">Bạn có thể đăng nhập, nhấn vào "Thêm vào giỏ hàng" món ăn bạn chọn, qua biểu tượng giỏ hàng, đặt hàng và chọn phương thức thanh toán</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="flush-headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                          Câu hỏi 3: Tôi có thể đổi địa chỉ giao hàng không?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: var(--surface-soft); color: var(--text-color);">Đúng vậy, bạn có thể thay đổi đơn hàng trong khi đang chuẩn bị đơn hàng.</div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="my-4">
+                    <label for="faqTextarea" class="form-label" style="color: var(--text-color);">Bạn có câu hỏi? Gửi ở đây:</label>
+                    <textarea class="form-control" id="faqTextarea" rows="3" style="width: 100%; background-color: var(--surface-soft); color: var(--text-color); border-color: var(--main-color); margin: 0 auto;"></textarea>
+                    <div class="text-center mt-3">
+                      <button id="submitQuestion" class="btn btn-primary" style="width: 50%;">Gửi câu hỏi</button>
+                    </div>
+                  </div>
+                                 
+            </div>
+        </div>
+        <footer class="mt-4">
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4">
+                    <h5>Địa điểm quán ăn</h5>
+                    <p>123 Đường ABC, Phường XYZ, Quận 1, TP.HCM</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18018.864729291476!2d-64.83761328850134!3d18.30162238778588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c051168c4c9f33d%3A0x4b2c4e6907c7bce7!2sLittle%20Saint%20James!5e0!3m2!1svi!2s!4v1795945629597!5m2!1svi!2s" width="100%" height="200" style="border:0;" allowfullscreen=""></iframe>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <h5>Quán ăn</h5>
+                    <ul class="list-unstyled">
+                        <li><div class="text-decoration-none">Giới thiệu</div></li>
+                        <li><div class="text-decoration-none">Điều khoản sử dụng</div></li>
+                        <li><div class="text-decoration-none">Giải quyết khuyết nại</div></li>
+                        <li><div class="text-decoration-none">Liên hệ</div></li>
+                        <li><div class="text-decoration-none">Chính sách của MiKayFood</div></li>
+                    </ul>
+                    <div class="footer-video mt-0.1">
+                        <iframe src="https://www.youtube.com/embed/kONyNQglfuk?autoplay=1&mute=1&controls=0&loop=1&playsinline=1&rel=0" title="Video giới thiệu quán"
+                        allow=" autoplay; encrypted-media"></iframe>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <h5>Kết nối với chúng tôi</h5>
+                    <div class="d-flex">
+                        <a href="https://youtu.be/dQw4w9WgXcQ?si=9MLkxiSM3mvKhG1J" target="_blank" class="me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="https://youtu.be/dQw4w9WgXcQ?si=9MLkxiSM3mvKhG1J" target="_blank" class="me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="https://youtu.be/dQw4w9WgXcQ?si=9MLkxiSM3mvKhG1J" target="_blank"><i class="fab fa-twitter fa-2x"></i></a>
+                    </div>
+                    <p><i class="fas fa-phone-alt mt-2"></i> Tổng đài hỗ trợ: 190xxxxx</p>
+                    <p><i class="fas fa-envelope"></i> Email: info@example.com</p>
+                    <p><i class="fa-solid fa-house"></i> CSKH: 69 Đường MMB, Quận 5, TP.HCM</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <p>&copy; 2024 MiKayFood. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </footer>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../JS/faq.js"></script>
+    <script src="../JS/auth.js"></script>
+</body>
+</html>
